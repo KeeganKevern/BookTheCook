@@ -16,17 +16,17 @@
       <div class="space-y-3">
         <h2 class="text-2xl font-bold">Chef Kevern</h2>
         <p class="text-gray-600 dark:text-gray-400">
-          With over 15 years of professional kitchen experience, I've cooked everywhere from quiet village pubs to city-centre chains to al a carte wine bars and bistros. Now I bring that same passion and skill directly to your table.
+          With over 15 years of professional kitchen experience, I've cooked everywhere from quiet village pubs to city-centre chains to à la carte wine bars and bistros. Now I bring that same passion and skill directly to your table.
         </p>
         <p class="text-gray-600 dark:text-gray-400">
-          Food is more than fuel - it's the centrepiece of every great gathering. My goal is to make your meal memorable, relaxed, and entirely personal to you.
+          Food is more than fuel — it's the centrepiece of every great gathering. My goal is to make your meal memorable, relaxed, and entirely personal to you.
         </p>
       </div>
     </section>
 
     <!-- Specialties -->
     <section class="space-y-4">
-      <h3 class="text-xl font-semibold">Specialties</h3>
+      <h3 class="text-xl font-semibold">Specialities</h3>
       <ul class="grid grid-cols-2 gap-3">
         <li v-for="specialty in specialties" :key="specialty" class="flex items-center gap-2 text-gray-600 dark:text-gray-400">
           <Icon name="mdi:check-circle-outline" size="18" class="text-black dark:text-white flex-shrink-0" />
@@ -56,7 +56,7 @@
         to="/Booking"
         class="px-8 py-3 bg-black text-white dark:bg-white dark:text-black rounded font-semibold hover:opacity-80 transition-opacity"
       >
-        Book a session
+        Book your chef
       </NuxtLink>
     </section>
 
@@ -67,18 +67,18 @@
 definePageMeta({ headerTitle: "Meet The Chef" });
 
 const specialties = [
-  "British and International Cuisine",
+  "British and international cuisine",
   "Seasonal produce menus",
   "Dietary accommodations",
-  "Canapés & small plate catering",
-  "Group gatherings & Private dining",
+  "Canapés & small-plate catering",
+  "Group gatherings & private dining",
   "Wine pairing suggestions",
 ];
 
 const testimonials = [
   {
     name: "Sarah & James",
-    quote: "This was our valentines day treat. The chef was subtle and we barely noticed he was there. Food was amazing.",
+    quote: "This was our Valentine's Day treat. The chef was subtle and we barely noticed he was there. Food was amazing.",
   },
   {
     name: "The Hendersons",
