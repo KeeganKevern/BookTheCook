@@ -6,7 +6,7 @@
         A private chef,<br />in your own home.
       </h2>
       <p class="text-lg text-gray-600 dark:text-gray-400 max-w-md">
-        Restaurant quality dining without leaving your front door. Book a personal chef for any occasion.
+        Restaurant-quality dining without leaving your front door. Book a personal chef for any occasion.
       </p>
       <div class="flex gap-4 flex-wrap justify-center">
         <NuxtLink

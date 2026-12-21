@@ -54,7 +54,7 @@ definePageMeta({ headerTitle: "How It Works" });
 const steps = [
   {
     title: "Get in touch",
-    description: "Fill out the contact form or send a message. Tell us about your occasion, how many guests, and any dietary requirements.",
+    description: "Fill in the booking request form. Tell us about your occasion, how many guests, and any dietary requirements.",
   },
   {
     title: "Plan your menu",
@@ -66,7 +66,7 @@ const steps = [
   },
   {
     title: "Sit back and enjoy",
-    description: "Relax with your dinner guest(s). Your chef handles all the cooking and leaves your kitchen spotless before they go.",
+    description: "Relax with your dinner guests. Your chef handles all the cooking and leaves your kitchen spotless before they go.",
   },
 ];
 
@@ -77,11 +77,11 @@ const faqs = [
   },
   {
     question: "How far in advance do I need to book?",
-    answer: "We recommend at least three week's notice to allow time for menu planning and sourcing ingredients, though we'll always try to accommodate last-minute requests.",
+    answer: "We recommend at least three weeks' notice to allow time for menu planning and sourcing ingredients, though we'll always try to accommodate last-minute requests.",
   },
   {
     question: "Do you cater for dietary requirements?",
-    answer: "Absolutely. Whether it's vegan, gluten-free, allergies, or personal preferences.",
+    answer: "Absolutely. Whether it's vegan, gluten-free, allergies, or personal preferences, just let us know.",
   },
   {
     question: "What's included in the price?",
@@ -89,7 +89,7 @@ const faqs = [
   },
   {
     question: "Do I need any special equipment?",
-    answer: "No - your chef brings everything required. A standard home kitchen is all that's needed.",
+    answer: "No — your chef brings everything required. A standard home kitchen is all that's needed.",
   },
 ];
 </script>
