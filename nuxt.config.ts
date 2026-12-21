@@ -6,11 +6,8 @@ export default defineNuxtConfig({
   modules: [
     "@nuxt/fonts",
     "@nuxt/icon",
-    "@nuxt/image",
-    "@nuxt/test-utils",
     "@nuxtjs/tailwindcss",
     "@pinia/nuxt",
-    "@nuxt/test-utils/module",
   ],
 
   // Chef-only pages depend on Firebase login, which only exists in the browser.
